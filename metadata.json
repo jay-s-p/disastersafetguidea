@@ -1,0 +1,5 @@
+{
+  "name": "Disaster Safety Guide",
+  "description": "An application providing essential 'Do's and Don'ts' for various natural disasters to help users stay safe. Select a disaster to view crucial safety tips and guidelines.",
+  "requestFramePermissions": []
+}
